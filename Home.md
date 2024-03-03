@@ -60,7 +60,7 @@
 
 ** 섹션 3. Todo App - 애플리케이션 구조 개선하기
 - 현재 앱 구조의 문제점 진단 및 개선된 앱 구조 소개
-  - 구조 개선
+  - 기존 개선
     - ![image](https://github.com/KwangtaekJung/inflearn-vue-intermediate/assets/78452555/b068ed02-b7d2-4751-8871-99e5e72ffc45)
   - 변경된 구조
     - ![image](https://github.com/KwangtaekJung/inflearn-vue-intermediate/assets/78452555/df642b42-3fb0-448d-8663-9c374f674549)
