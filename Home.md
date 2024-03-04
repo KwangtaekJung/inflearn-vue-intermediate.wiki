@@ -1,11 +1,10 @@
 ## [Wiki Home](https://github.com/KwangtaekJung/KwangtaekJung.github.io/wiki)
-
-** 섹션 0. 강의 오리엔테이션
+## 섹션 0. 강의 오리엔테이션
 - 강의 소개
 - 개발 환경 설정 및 깃헙 리포지토리 클론
   - https://github.com/joshua1988/vue-intermediate
 
-** 섹션 1. Todo App - 프로젝트 소개 및 구성
+## 섹션 1. Todo App - 프로젝트 소개 및 구성
 - 뷰 CLI로 프로젝트 생성하기
   - vue upgrade
     - `npm install -g @vue/cli` or `yarn global add @vue/cli`
@@ -27,7 +26,7 @@
 - 프로젝트 소개 및 컴포넌트 설계 방법
 
 
-** 섹션 2. Todo App - 프로젝트 구현
+## 섹션 2. Todo App - 프로젝트 구현
 - 컴포넌트 생성 및 등록하기
 
 - 파비콘, 아이콘, 폰트, 반응형 태그 설정하기
@@ -58,7 +57,7 @@
 - 깃헙 브랜치 안내
 
 
-** 섹션 3. Todo App - 애플리케이션 구조 개선하기
+## 섹션 3. Todo App - 애플리케이션 구조 개선하기
 - 현재 앱 구조의 문제점 진단 및 개선된 앱 구조 소개
   - 기존 개선
     - ![image](https://github.com/KwangtaekJung/inflearn-vue-intermediate/assets/78452555/b068ed02-b7d2-4751-8871-99e5e72ffc45)
@@ -79,7 +78,7 @@
 - 리팩토링이 완료된 애플리케이션 정리
 
 
-** 섹션 4. Todo App - 사용자 경험 개선
+## 섹션 4. Todo App - 사용자 경험 개선
 - 모달 컴포넌트 등록
   - [모달 코드 안내 링크](https://v2.vuejs.org/v2/examples/modal.html)
 
@@ -90,11 +89,11 @@
 - 트렌지션 소개 및 구현
   - https://v2.vuejs.org/v2/guide/transitions
 
-** 섹션 5. 강의 중간 정리
+## 섹션 5. 강의 중간 정리
 - 강의 중간 정리
 
 
-** 섹션 6. ES6 for Vue.js - 오리엔테이션
+## 섹션 6. ES6 for Vue.js - 오리엔테이션
 - ES6 강의 개요 및 목표 소개
 
 - ES6 배경과 Babel 소개
@@ -110,14 +109,14 @@
 - [리팩토링] const와 let
 
 
-** 섹션 8. ES6 for Vue.js - 화살표 함수
+## 섹션 8. ES6 for Vue.js - 화살표 함수
 
 - 화살표 함수 소개 및 설명
 
 - 화살표 함수 실습
 
 
-** 섹션 9. ES6 for Vue.js - Enhanced Object Literals
+## 섹션 9. ES6 for Vue.js - Enhanced Object Literals
 4 강 ∙ 8분
 속성 메서드의 축약 특징 설명
 03:04
@@ -128,12 +127,12 @@
 [리팩토링] 속성명의 축약 특징 리팩토링
 01:41
 
-** 섹션 10. ES6 for Vue.js - Modules
+## 섹션 10. ES6 for Vue.js - Modules
 1 강 ∙ 6분
 Modules
 06:11
 
-** 섹션 11. Vuex - 소개
+## 섹션 11. Vuex - 소개
 3 강 ∙ 21분
 Vuex 소개
 미리보기
@@ -143,7 +142,7 @@ Flux와 MVC 패턴 소개 및 Flux 등장 �
 Vuex가 필요한 이유, Vuex 컨셉, Vuex 구조
 09:16
 
-** 섹션 12. Vuex- 주요 기술 요소
+## 섹션 12. Vuex- 주요 기술 요소
 10 강 ∙ 1시간 10분
 Vuex 설치 및 등록
 05:39
@@ -166,7 +165,7 @@ actions 소개 및 예제
 왜 actions에 비동기 로직을 선언해야 하는가?
 02:12
 
-** 섹션 13. Vuex - 헬퍼 함수
+## 섹션 13. Vuex - 헬퍼 함수
 8 강 ∙ 50분
 헬퍼 함수 및 ES6 Spread 연산자 소개
 08:53
@@ -185,7 +184,7 @@ mapMutations, mapActions 소개 및 헬퍼의 유연한 문법
 뷰엑스로 리팩토링한 애플리케이션 구조 분석 및 정리
 07:23
 
-** 섹션 14. Vuex - 프로젝트 구조화 및 모듈화
+## 섹션 14. Vuex - 프로젝트 구조화 및 모듈화
 2 강 ∙ 16분
 스토어 속성 모듈화 방법
 09:09
