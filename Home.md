@@ -3,7 +3,7 @@
 ** 섹션 0. 강의 오리엔테이션
 - 강의 소개
 - 개발 환경 설정 및 깃헙 리포지토리 클론
-
+  - https://github.com/joshua1988/vue-intermediate
 
 ** 섹션 1. Todo App - 프로젝트 소개 및 구성
 - 뷰 CLI로 프로젝트 생성하기
@@ -80,45 +80,42 @@
 
 
 ** 섹션 4. Todo App - 사용자 경험 개선
-4 강 ∙ 31분
-모달 컴포넌트 등록
-09:02
-[퀴즈] 모달 컴포넌트의 slot 소개 및 퀴즈 안내
-08:15
-[퀴즈] slot 퀴즈 풀이 및 모달 컴포넌트 기능 구현
-05:48
-트렌지션 소개 및 구현
-08:21
+- 모달 컴포넌트 등록
+  - [모달 코드 안내 링크](https://v2.vuejs.org/v2/examples/modal.html)
+
+- [퀴즈] 모달 컴포넌트의 slot 소개 및 퀴즈 안내
+
+- [퀴즈] slot 퀴즈 풀이 및 모달 컴포넌트 기능 구현
+
+- 트렌지션 소개 및 구현
+  - https://v2.vuejs.org/v2/guide/transitions
 
 ** 섹션 5. 강의 중간 정리
-1 강 ∙ 2분
-강의 중간 정리
-미리보기
-02:16
+- 강의 중간 정리
+
 
 ** 섹션 6. ES6 for Vue.js - 오리엔테이션
-2 강 ∙ 7분
-ES6 강의 개요 및 목표 소개
-02:37
-ES6 배경과 Babel 소개
-05:06
-섹션 7. ES6 for Vue.js - const & let
-4 강 ∙ 24분
-const & let 소개
-04:03
-[ES5의 주요 특징]변수 스코프와 호이스팅
-09:53
-const와 let 추가 설명 및 정리
-06:25
-[리팩토링] const와 let
-04:03
+- ES6 강의 개요 및 목표 소개
+
+- ES6 배경과 Babel 소개
+
+## 섹션 7. ES6 for Vue.js - const & let
+
+- const & let 소개
+
+- [ES5의 주요 특징]변수 스코프와 호이스팅
+
+- const와 let 추가 설명 및 정리
+
+- [리팩토링] const와 let
+
 
 ** 섹션 8. ES6 for Vue.js - 화살표 함수
-2 강 ∙ 9분
-화살표 함수 소개 및 설명
-04:29
-화살표 함수 실습
-05:04
+
+- 화살표 함수 소개 및 설명
+
+- 화살표 함수 실습
+
 
 ** 섹션 9. ES6 for Vue.js - Enhanced Object Literals
 4 강 ∙ 8분
