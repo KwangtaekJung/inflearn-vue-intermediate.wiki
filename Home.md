@@ -150,7 +150,31 @@
 ## 섹션 8. ES6 for Vue.js - 화살표 함수
 
 - 화살표 함수 소개 및 설명
+  - 함수를 정의할 때 `function`이라는 키워드를 사용하지 않고 `=>`로 대체한다.
+  - 흔히 사용하는 콜백 함수의 문법을 간결화할 수 있다.
+    ```
+    // ES5 함수 표현식
+    var sum = function(a, b) {
+      return a + b;
+    };
 
+    // ES6의 함수 표현식
+    var sum = (a, b) => {
+      return a + b;
+    }
+    ```
+  - 화살표 함수 사용 예시
+    ```
+    // ES5
+    var arr = ["a", "b", "c"];
+    arr.forEach(function(value) {
+      console.log(value);
+    });
+
+    // ES6
+    var arr = ["a", "b", "c"];
+    arr.forEach(value => console.log(value));
+    ```
 - 화살표 함수 실습
 
 
