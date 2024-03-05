@@ -179,20 +179,70 @@
 
 
 ## 섹션 9. ES6 for Vue.js - Enhanced Object Literals
-4 강 ∙ 8분
-속성 메서드의 축약 특징 설명
-03:04
-[리팩토링] 속성 메서드의 축약 특징 리팩토링
-02:46
-속성명의 축약 특징 설명
-00:57
-[리팩토링] 속성명의 축약 특징 리팩토링
-01:41
+
+- 속성 메서드의 축약 특징 설명
+  ```
+  // ES5
+  var dictionary = {
+    lookup: function() {
+      console.log('found sth');
+    }
+  }
+  // ES6
+  var dictionary = {
+    lookup() {
+      console.log('found sth');
+    }
+  }
+  ```
+- [리팩토링] 속성 메서드의 축약 특징 리팩토링
+
+- 속성명의 축약 특징 설명
+  - 객체의 `속성명`과 `값`이 동일할 때 축약 가능
+  ```
+  var figures = 10;
+  var dictionary = {
+    // figures: firures
+    figures
+  };
+  ```
+
+- [리팩토링] 속성명의 축약 특징 리팩토링
+
 
 ## 섹션 10. ES6 for Vue.js - Modules
-1 강 ∙ 6분
-Modules
-06:11
+- Modules
+  - 자바 스크립트 모듈화 방법
+  - 자바 스크립트 모듈 로더 라이브러리(AMD, Commons JS) 기능을 js 언어 자체에서 지원
+  - 호출되기 전까지는 코드 실행과 동작을 하지 않는 특징이 있음.
+    ```
+    // libs/math.js
+    export function sum(x, y) {
+      return x + y;
+    }
+    export var pi = 3.141593;
+
+    // main.js
+    import {sum} from 'libs/math.js'
+    sum(1, 2);
+    ```
+  - Vue.js에서 마주칠 `default` export
+    ```
+    // util.js
+    export default function(x) {
+      return console.log(x);
+    }
+
+    // main.js
+    import util from 'util.js';
+    console.log(util);
+    util("hi");
+
+    // app.js
+    import log from 'util.js';
+    console.log(log);
+    log("hi");
+    ```
 
 ## 섹션 11. Vuex - 소개
 3 강 ∙ 21분
