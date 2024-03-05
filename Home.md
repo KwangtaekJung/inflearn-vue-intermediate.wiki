@@ -95,16 +95,54 @@
 
 ## 섹션 6. ES6 for Vue.js - 오리엔테이션
 - ES6 강의 개요 및 목표 소개
+  - ES6의 여러가지 문법 중 Vue.js 코딩을 간편하게 해주는 문법 학습
 
 - ES6 배경과 Babel 소개
+  - ES6
+    - ECMAScript 2015와 동일한 용어
+    - 최신 Front-End Framwork 인 React, Angular, Vue에서 권고하는 언어 형식
+    - ES5에 비해 문법이 간결해져서 익숙해지면 코딩이 편해짐.
+  - Babel
+    - 구 버전 브라우저 중에서는 ES6의 기능을 지원하지 않는 브라우저가 있으므로 transpilling이 필요함.
+    - ES6 문법을 각 브라우저의 호환 가능한 ES5로 변환하는 컴파일러
+    - https://babeljs.io
 
 ## 섹션 7. ES6 for Vue.js - const & let
 
 - const & let 소개
+  - 새로운 변수 선언 방식
+  - 블록 단위 {}로 변수의 범위가 제한되었음.
+  - const: 한번 선언한 값에 대해서는 `변경`할 수 없음 (상수 개념)
+  - let: 한번 선언한 값에 대해서 다시 `선언`할 수 없음
 
 - [ES5의 주요 특징]변수 스코프와 호이스팅
+  - 변수의 Scope
+    - 기존 자바스크립트(ES5)는 {}에 상관없이 스코프가 설정됨.
+  - Hoisting
+    - Hoisting 이란 선언한 함수와 변수를 해석기가 가장 상단에 있는 것처럼 인식한다.
+    - js 해석기는 코드의 라인 순서와 관계없이 `함수 선언식`과 `변수`를 위한 메모리 공간을 먼저 확보한다.
+      - 함수 선언식 vs 함수 표현식 ==> 함수 표현식은 해당 사항 없음에 주의할 것!!
+        ```
+        function sum() {         ==> 함수 선언식(function statement)
+            return 10 + 20;
+        }
+        ```
+        ```
+        var sum = function() {    ==> 함수 표현식(function expression)
+            return 10 + 20;
+        }
+        ```
+    - 따라서, function a()과 var는 코드의 최상단으로 끌어 올려진 것(hoisted)처럼 보인다.
 
 - const와 let 추가 설명 및 정리
+  - ES6의 const, let은 {} 단위로 변수의 범위가 제한됨.
+  - const로 지정한 값은 변경이 불가능하나, 객체나 배열의 내부는 변경할 수 있다.
+    ```
+    const a = {};
+    a.num = 10;
+    const b = [];
+    b.push(200);
+    ```
 
 - [리팩토링] const와 let
 
