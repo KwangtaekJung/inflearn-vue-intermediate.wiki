@@ -60,9 +60,9 @@
 ## 섹션 3. Todo App - 애플리케이션 구조 개선하기
 - 현재 앱 구조의 문제점 진단 및 개선된 앱 구조 소개
   - 기존 개선
-    - ![image](https://github.com/KwangtaekJung/inflearn-vue-intermediate/assets/78452555/b068ed02-b7d2-4751-8871-99e5e72ffc45)
+    - <img src="https://github.com/KwangtaekJung/inflearn-vue-intermediate/assets/78452555/b068ed02-b7d2-4751-8871-99e5e72ffc45" width=600>
   - 변경된 구조
-    - ![image](https://github.com/KwangtaekJung/inflearn-vue-intermediate/assets/78452555/df642b42-3fb0-448d-8663-9c374f674549)
+    - <img src="https://github.com/KwangtaekJung/inflearn-vue-intermediate/assets/78452555/df642b42-3fb0-448d-8663-9c374f674549" width=600>
 
 
 - [리팩토링] 할 일 목록 표시 기능
@@ -245,61 +245,112 @@
     ```
 
 ## 섹션 11. Vuex - 소개
-3 강 ∙ 21분
-Vuex 소개
-미리보기
-04:12
-Flux와 MVC 패턴 소개 및 Flux 등장 배경
-08:27
-Vuex가 필요한 이유, Vuex 컨셉, Vuex 구조
-09:16
+
+- Vuex 소개
+  - 상태 관리 라이브러리
+  - 복잡한 애플리케이션의 컴포넌트들을 효율적으로 관리하기 위한 라이브러리
+
+- Flux와 MVC 패턴 소개 및 Flux 등장 배경
+  - Vuex란?
+    - 무수히 많은 컴포넌트의 데이터를 관리하기 위한 상태 관리 패턴이자 라이브러리
+    - React의 Flux 패턴에서 기인함
+    - Vue.js 중고급 개발자로 성장하기 위한 필수 관문
+  - Flux란?
+    - MVC 패턴의 복잡한 데이터 흐름 문제를 해결하는 개발 패턴 - Undirectional data flow
+    - Action -> Dispatcher -> Model -> View
+      1. action: 화면에서 발생하는 이벤트 또는 사용자의 입력
+      2. dispatcher: 데이터를 변경하는 방법, 메서드
+      3. model: 화면에 표시할 데이터
+      4. view: 사용자에게 비춰지는 화면
+  - MVC 패턴과 Flux 패턴 비교
+    - MVC 패턴
+      - Controller -> Model <-> View
+    - Flux 패턴
+      - Action -> Dispatcher -> Model -> View
+    - MVC 패턴의 문제점
+      - 기능 추가 및 변경에 따라 생기는 문제점을 예측할 수 없음. 예) 페이스북 채팅 화면
+      - 앱이 복잡해지면서 생기는 업데이트 루프
+      - <img src="https://github.com/KwangtaekJung/inflearn-vue-intermediate/assets/78452555/fab65eac-6c1d-4d15-88e8-4e506dccd130" width=600>
+    - Flux 패턴의 단방향 데이터 흐름
+      - 데이터의 흐름이 여러 갈래로 나뉘지 않고 단방향으로만 처리
+      - <img src="https://github.com/KwangtaekJung/inflearn-vue-intermediate/assets/78452555/c56b98fa-d0c9-4d5e-80a6-38d3ce848f4e" width=600>
+
+- Vuex가 필요한 이유, Vuex 컨셉, Vuex 구조
+  - Vuex가 왜 필요할까?
+    - 복잡한 애플리케이션에서 컴포넌트의 개수가 많아지면 컴포넌트 간에 데이터 전달이 어려워진다.
+    - <img src="https://github.com/KwangtaekJung/inflearn-vue-intermediate/assets/78452555/c0f19425-8fdf-4d03-975e-bae07456ec57" width=600>
+  - 이벤트 버스로 해결?
+    - 어디서 이벤트를 보냈는지 혹은 어디서 이벤트를 받았는지 알기 어려움
+      ```
+      // Login.vue
+      eventBus.$emit('fetch', loginInfo);
+      // List.vue
+      eventBus.$on('display', data => this.displayOnScreen(data));
+      // Chart.vue
+      eventBus.$emit('refreshData', charData);
+      ```
+    - 컴포넌트 간 데이터 전달이 명시적이지 않음.
+  - Vuex로 해결할 수 있는 문제
+    - MVC 패턴에서 발생하는 구조적 오류
+    - 컴포넌트 간 데이터 전달 명시
+    - 여러 개의 컴퍼넌트에서 같은 데이터를 업데이트 할 때 동기화 문제
+  - Vuex 컨셉
+    - State: 컨포넌트 간에 공유하는 데이터 `data()`
+    - View: 데이터를 표시하는 화면 `template`
+    - Action: 사용자의 입력에 따라 데이터를 변경하는 `methods`
+  - Vuex 구조
+    - 컴포넌트 -> 비동기 로직(Actions) -> 동기 로직(Mutations) -> 상태(State)
+    - <img src="https://github.com/KwangtaekJung/inflearn-vue-intermediate/assets/78452555/7dbcd697-84ae-43c0-b8f9-b6141c44e952" width=600>
+
+  - 참고
+    - [자바스크립트 비동기 처리와 콜백 함수 글 링크(클릭)](https://joshua1988.github.io/web-development/javascript/javascript-asynchronous-operation/) [자바스크립트 Promise 쉽게 이해하기 글 링크(클릭)](https://joshua1988.github.io/web-development/javascript/promise-for-beginners/)
 
 ## 섹션 12. Vuex- 주요 기술 요소
-10 강 ∙ 1시간 10분
-Vuex 설치 및 등록
-05:39
-state와 getters 소개
-05:12
-[리팩토링] state 속성 적용
-09:44
-mutations와 commit() 형식 소개
-05:15
-[리팩토링&퀴즈] mutations 적용 및 퀴즈 안내
-11:47
-[리팩토링&퀴즈] mutations 퀴즈 풀이 및 할 일 지우기 기능 구현
-08:24
-[리팩토링] mutations로 할 일 추가, 완료, 모두 삭제 구현
-10:37
-왜 mutations로 상태를 변경해야 하는가?
-03:42
-actions 소개 및 예제
-07:35
-왜 actions에 비동기 로직을 선언해야 하는가?
-02:12
+
+- Vuex 설치 및 등록
+
+- state와 getters 소개
+
+- [리팩토링] state 속성 적용
+
+- mutations와 commit() 형식 소개
+
+- [리팩토링&퀴즈] mutations 적용 및 퀴즈 안내
+
+- [리팩토링&퀴즈] mutations 퀴즈 풀이 및 할 일 지우기 기능 구현
+
+- [리팩토링] mutations로 할 일 추가, 완료, 모두 삭제 구현
+
+- 왜 mutations로 상태를 변경해야 하는가?
+
+- actions 소개 및 예제
+
+- 왜 actions에 비동기 로직을 선언해야 하는가?
+
 
 ## 섹션 13. Vuex - 헬퍼 함수
-8 강 ∙ 50분
-헬퍼 함수 및 ES6 Spread 연산자 소개
-08:53
-mapState, mapGetters 소개 및 ES6 Spread 연산자 쓰는 이유
-05:35
-[리팩토링] getters와 mapGetters 적용하기
-06:52
+
+- 헬퍼 함수 및 ES6 Spread 연산자 소개
+
+- mapState, mapGetters 소개 및 ES6 Spread 연산자 쓰는 이유
+
+- [리팩토링] getters와 mapGetters 적용하기
+
 mapMutations, mapActions 소개 및 헬퍼의 유연한 문법
-04:57
+
 [리팩토링 & 퀴즈] mapMutations 적용 및 퀴즈
-06:01
+
 [리팩토링 & 퀴즈] mapMutations 퀴즈 풀이
-03:24
+
 헬퍼 함수가 주는 간편함
-07:11
+
 뷰엑스로 리팩토링한 애플리케이션 구조 분석 및 정리
-07:23
+
 
 ## 섹션 14. Vuex - 프로젝트 구조화 및 모듈화
-2 강 ∙ 16분
-스토어 속성 모듈화 방법
-09:09
-스토어 모듈화 방법
-07:01
+
+- 스토어 속성 모듈화 방법
+
+- 스토어 모듈화 방법
+
 
