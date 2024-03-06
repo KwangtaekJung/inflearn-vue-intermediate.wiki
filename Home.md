@@ -60,9 +60,9 @@
 ## 섹션 3. Todo App - 애플리케이션 구조 개선하기
 - 현재 앱 구조의 문제점 진단 및 개선된 앱 구조 소개
   - 기존 개선
-    - <img src="https://github.com/KwangtaekJung/inflearn-vue-intermediate/assets/78452555/b068ed02-b7d2-4751-8871-99e5e72ffc45" width=600>
+    - <img src="https://github.com/KwangtaekJung/inflearn-vue-intermediate/assets/78452555/b068ed02-b7d2-4751-8871-99e5e72ffc45" width=500>
   - 변경된 구조
-    - <img src="https://github.com/KwangtaekJung/inflearn-vue-intermediate/assets/78452555/df642b42-3fb0-448d-8663-9c374f674549" width=600>
+    - <img src="https://github.com/KwangtaekJung/inflearn-vue-intermediate/assets/78452555/df642b42-3fb0-448d-8663-9c374f674549" width=500>
 
 
 - [리팩토링] 할 일 목록 표시 기능
@@ -278,7 +278,7 @@
 - Vuex가 필요한 이유, Vuex 컨셉, Vuex 구조
   - Vuex가 왜 필요할까?
     - 복잡한 애플리케이션에서 컴포넌트의 개수가 많아지면 컴포넌트 간에 데이터 전달이 어려워진다.
-    - <img src="https://github.com/KwangtaekJung/inflearn-vue-intermediate/assets/78452555/c0f19425-8fdf-4d03-975e-bae07456ec57" width=600>
+    - <img src="https://github.com/KwangtaekJung/inflearn-vue-intermediate/assets/78452555/c0f19425-8fdf-4d03-975e-bae07456ec57" width=500>
   - 이벤트 버스로 해결?
     - 어디서 이벤트를 보냈는지 혹은 어디서 이벤트를 받았는지 알기 어려움
       ```
