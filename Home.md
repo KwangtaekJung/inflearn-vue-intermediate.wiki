@@ -308,6 +308,15 @@
 ## 섹션 12. Vuex- 주요 기술 요소
 
 - Vuex 설치 및 등록
+  - Vuex 설치하기
+    - Vuex는 싱글 파일 컴포넌트 체계에서 NPM 방식으로 라이브러리를 설치하는게 좋다.
+      - `npm install vuex --save`
+    - ES6와 함께 사용해야 더 많은 기능과 이점을 제공받을 수 있음.
+    - 참고
+      - 2022년 2월 7일부터 Vuex 라이브러리를 설치할 때 아래와 같이 라이브러리 버전을 명시해 주셔야 합니다 :)
+        - `npm i vuex@3.6.2`
+      - 위 변화와 관련하여 간단하게 글을 정리했습니다. 궁금하신 분들은 참고해 주세요 :)
+      - [라이브러리 버전과 공식 문서 주소 변경](https://joshua1988.github.io/web-development/vuejs/vue3-as-default/)
 
 - state와 getters 소개
 
