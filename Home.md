@@ -253,7 +253,7 @@
 - Flux와 MVC 패턴 소개 및 Flux 등장 배경
   - Vuex란?
     - 무수히 많은 컴포넌트의 데이터를 관리하기 위한 상태 관리 패턴이자 라이브러리
-    - React의 Flux 패턴에서 기인함
+    - React의 Flux 패턴에서 기인함.
     - Vue.js 중고급 개발자로 성장하기 위한 필수 관문
   - Flux란?
     - MVC 패턴의 복잡한 데이터 흐름 문제를 해결하는 개발 패턴 - Undirectional data flow
@@ -319,6 +319,27 @@
       - [라이브러리 버전과 공식 문서 주소 변경](https://joshua1988.github.io/web-development/vuejs/vue3-as-default/)
 
 - state와 getters 소개
+  - Vuex 기술 요소
+    - state: 여러 컴포넌트에 공유되는 데이터 `data`
+      ```
+      // Vue
+      data: {
+        message: 'Hello Vue.js'
+      }
+      // Vuex
+      state: {
+        message: 'Hello Vue.js'
+      }
+      ```
+      ```
+      <!-- Vue -->
+      <p>{{ message }}</p>
+      <!-- Vuex -->
+      <p>{{ this.$store.state.message }}</p>
+      ```
+    - getters: 연산된 state 값을 접근하는 속성, `computed`처럼 미리 연산된 값을 접근하는 속성
+    - mutations: state 값을 변경하는 이벤트 로직, 메서드 `methods`
+    - actions: 비동기 처리 로직을 선언하는 메서드 async `methods`
 
 - [리팩토링] state 속성 적용
 
