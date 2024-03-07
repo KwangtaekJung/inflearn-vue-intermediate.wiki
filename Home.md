@@ -249,6 +249,7 @@
 - Vuex 소개
   - 상태 관리 라이브러리
   - 복잡한 애플리케이션의 컴포넌트들을 효율적으로 관리하기 위한 라이브러리
+  - 데이터를 Store라는 곳을 통해서 관리하고 프로젝트에 존재하는 모든 컴포넌트들이 이 Store를 사용하는 방식이다.
 
 - Flux와 MVC 패턴 소개 및 Flux 등장 배경
   - Vuex란?
@@ -344,6 +345,26 @@
 - [리팩토링] state 속성 적용
 
 - mutations와 commit() 형식 소개
+  - `state`의 값을 변경할 수 있는 유일한 방법이자 메서드
+  - `mutations`은 commit()으로 동작시킨다.
+    ```
+    // store.js
+    state: { num: 10 },
+    mutations: {
+      printNumbers(state) {
+        return state.num
+      },
+      sumNumbers(state, anotherNum) {
+        return state.num + anotherNum;
+      }
+    }
+
+    // App.vue
+    this.$store.commit('printNumbers');
+    this.$store.commit('sumNumbers', 20);
+    ```
+  - state를 변경하기 위해 mutations을 동작시킬 때 인자(payload)를 전달할 수 있음.
+    - 통상적으로 payload라는 파라미터 이름을 사용한다.
 
 - [리팩토링&퀴즈] mutations 적용 및 퀴즈 안내
 
@@ -352,8 +373,42 @@
 - [리팩토링] mutations로 할 일 추가, 완료, 모두 삭제 구현
 
 - 왜 mutations로 상태를 변경해야 하는가?
+  - 여러 개의 컴포넌트에서 아래와 같이 state 값을 변경하는 경우 어느 컴포넌트에서 해당 state를 변경했는지 추적하기가 어렵다.
+    ```
+    methods: {
+      increaseCounter() { this.$store.state.counter++; }
+    }
+    ```
+  - 특정 시점에 어떤 컨포넌트가 state를 접근하여 변경한 건지 확인하기 어렵기 때문
+  - 따라서, 뷰의 반응성을 거스르지 않게 명시적으로 상태 변화를 수행.
 
 - actions 소개 및 예제
+  - actions란?
+    - 비동기 처리 로직을 선언하는  메서드. 비동기 로직을 담당하는 mutations
+    - 데이터 요청, Promise, ES6 async와 같은 비동기 처리는 모두 actions에 선언
+    ```
+    // store.js
+    state: { num: 10 },
+    mutations: {
+      doubleNumber(state) {
+        state.num * 2;
+      }
+    },
+    actions: {
+      delayDoubleNumber(context) {
+        context.commit('doubleNumber');
+      }
+    }
+    // App.vue
+    this.$store.dispatch('delayDoubleNumber');
+    ```
+  - actions 비동기 코드 예제1
+    - <img src="https://github.com/KwangtaekJung/inflearn-vue-intermediate/assets/78452555/baab6ea1-63c6-45e1-aa96-56c0b0879d38" width=650>
+
+  - actions 비동기 코드 예제2
+    - <img src="https://github.com/KwangtaekJung/inflearn-vue-intermediate/assets/78452555/bc74d1ac-e4e8-4ff1-9b57-fe17eb508e2a" width=650>
+
+
 
 - 왜 actions에 비동기 로직을 선언해야 하는가?
 
