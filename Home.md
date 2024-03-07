@@ -409,7 +409,7 @@
 
 - 왜 actions에 비동기 로직을 선언해야 하는가?
   - 언제 어느 컴포넌트에서 해당 state를 호출하고, 변경했는지 확인하기가 어려움.
-  - ![image](https://github.com/KwangtaekJung/inflearn-vue-intermediate/assets/78452555/01c8f3ff-5432-4949-bb1c-fc6bbd000efb)
+  - <img src="https://github.com/KwangtaekJung/inflearn-vue-intermediate/assets/78452555/01c8f3ff-5432-4949-bb1c-fc6bbd000efb" width=550>
     - 여러 개의 컴포넌트에서 mutations로 시간 차를 두고 state를 변경하는 경우
     - state 값의 변화를 추적하기 어렵기 때문에 mutatons 속성에는 동기 처리 로직만 넣어야 한다.
 
