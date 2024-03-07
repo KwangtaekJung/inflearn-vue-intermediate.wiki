@@ -449,9 +449,9 @@
       ```
       // App.vue
       import { mapGetters } from 'vuex'
-      // 헬퍼 미사용) computed() { todoItems() { return this.$store.getters.storedTodoItems; } }
-      // 헬퍼 사용1) computed() { ...mapGetters({ todoItems: 'storedTodoItems' }) }
-      // 헾러 사용2)
+      // 예시 헬퍼 미사용) computed() { todoItems() { return this.$store.getters.storedTodoItems; } }
+      // 예시 헬퍼 사용1)  computed() { ...mapGetters({ todoItems: 'storedTodoItems' }) }
+      // 예시 헬퍼 사용2)  computed() { ...mapGetters(['storedTodoItems']) }  
       computed() { ...mapGetters(['reverseMessage']) }  
       
       // store.js
