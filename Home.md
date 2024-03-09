@@ -525,7 +525,30 @@
 ## 섹션 14. Vuex - 프로젝트 구조화 및 모듈화
 
 - 스토어 속성 모듈화 방법
+  - 프로젝트 구조화와 모듈화 방법1
+    - Vuex.store({})의 속성을 모듈로 연결한다.
+    - ES6의 Import & Export를 이용하여 속성별로 모듈화한다. 
 
 - 스토어 모듈화 방법
+  - 프로젝트 구조화와 모듈화 방법2
+    - 앱이 비대해져서 1개의 store로는 관리가 힘들 때 modules 속성 사용
+      ```
+      // store.js
+      import Vue from 'vue'
+      import Vuex from 'vuex'
+      import todo from 'modules/todo.js'
+      
+      export const store = new Vuex.Store({
+        modules: {
+          moduleA: todo,  // 모듈 명칭: 모듈 파일명
+          todo            // todo: todo
+        }
+      });
 
+      // todo.js
+      const state = {}
+      const getters = {}
+      const mutations = {}
+      const actions = {}
+      ```
 
