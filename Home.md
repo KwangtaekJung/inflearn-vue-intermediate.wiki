@@ -423,9 +423,19 @@
       - mutations -> mapMutations
       - actions -> mapActions
   - 헬퍼의 사용법
-    - 헬퍼를 사용하고자 하는 vue 파일에서 아래와 같이 해당 헬퍼를 로
+    - 헬퍼를 사용하고자 하는 vue 파일에서 아래와 같이 해당 헬퍼를 로딩
     - <img src="https://github.com/KwangtaekJung/inflearn-vue-intermediate/assets/78452555/551ab04c-2802-4ed4-8bdb-fbb9fbd6bb85" width=600>
-
+      - Object Spread Operator
+        ```
+        let josh = {
+          field: 'web',
+          language: 'js'
+        };
+        let developer = {
+          nation: 'korea',
+          ...josh
+        };
+        ```
 - mapState, mapGetters 소개 및 ES6 Spread 연산자 쓰는 이유
   - mapState
     - Vuex에 선언한 state 속성을 뷰 컴포넌트에 더 쉽게 연결해주는 헬퍼
@@ -469,9 +479,42 @@
 - [리팩토링] getters와 mapGetters 적용하기
 
 - mapMutations, mapActions 소개 및 헬퍼의 유연한 문법
+  - Vuex에 선헌한 mutations 속성을 뷰 컴포넌트에 더 쉽게 연결해주는 헬퍼
+    ```
+    // App.vue
+    import { mapMutations } from 'vuex'
+
+    methods: {
+      ...mapMutations(['clickBtn']),
+      authLogin() {},
+      displayTable() {}
+    }
+    // store.js
+    mutatinos: {
+      clickBtn(state) {
+        alret(state.msg);
+      }
+    }
+    ```
+  - Vuex에 선헌한 actions 속성을 뷰 컴포넌트에 더 쉽게 연결해주는 헬퍼
+  - 헬퍼의 유연한 문법
+    - Vuex에 선언한 속석을 그대로 컴포넌트에 연결하는 문법
+      ```
+      // 배열 리터럴
+      ...mapMutations([
+        'clickBtn',  // 'clickBtn': clickBtn
+        'addNumber'  // addNumber(인자)
+      ])
+      ```
+    - Vuex에 선언한 속석을 컴포넌트의 특정 메서드에다가 연결하는 문법
+      ```
+      // 객체 리터럴
+      ...mapMutations({
+        popupMsg: 'clickBtn'  // 컴포넌트 메서드 명: Store의 뮤테이션 명
+      })
+      ```
 
 - [리팩토링 & 퀴즈] mapMutations 적용 및 퀴즈
-
 - [리팩토링 & 퀴즈] mapMutations 퀴즈 풀이
 
 - 헬퍼 함수가 주는 간편함
